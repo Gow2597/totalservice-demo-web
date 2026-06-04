@@ -221,11 +221,7 @@ function Hero() {
         background: 'linear-gradient(135deg, rgba(15,23,42,0.92) 0%, rgba(30,58,138,0.82) 50%, rgba(15,23,42,0.88) 100%)',
       }} />
 
-<<<<<<< HEAD
-      <div style={{ position: 'relative', zIndex: 10, maxWidth: 900, margin: '0 auto', padding: '0 24px', textAlign: 'center', paddingTop: '80px'}}>
-=======
-      <div style={{ position: 'relative', zIndex: 10, maxWidth: 900, margin: '0 auto', padding: '0 24px', textAlign: 'center' }}>
->>>>>>> cb49bd713edf2a0187660e0702360ba1564cc553
+      <div style={{ position: 'relative', zIndex: 10, maxWidth: 900, margin: '0 auto', padding: '80px 24px 0 24px', textAlign: 'center'}}>
         {/* <div style={{
           display: 'inline-flex', alignItems: 'center', gap: 8,
           background: 'rgba(37,99,235,0.2)', border: '1px solid rgba(96,165,250,0.35)',
