@@ -1,17 +1,30 @@
-# React + Vite
+# TotalService — Demo Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Demo en vivo:** [totalservice-demo-web.vercel.app](https://totalservice-demo-web.vercel.app)
 
-Currently, two official plugins are available:
+Sitio web demo para empresa de servicios. Desarrollado con React y Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
 
-## React Compiler
+- **React**
+- **Vite**
+- **Tailwind CSS**
+- **pnpm**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Correr localmente
 
-## Expanding the ESLint configuration
+```bash
+pnpm install
+pnpm dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# totalservice-demo-web
+El sitio estará disponible en [http://localhost:5173](http://localhost:5173).
+
+## Scripts
+
+| Comando | Descripción |
+|---|---|
+| `pnpm dev` | Servidor de desarrollo |
+| `pnpm build` | Build de producción |
+| `pnpm preview` | Preview del build local |
+| `pnpm lint` | Linting con ESLint |
